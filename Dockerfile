@@ -9,6 +9,8 @@ RUN npm run build
 
 # 2) API + website (Render gives the port in $PORT)
 FROM python:3.12-slim
+RUN apt-get update && apt-get install -y --no-install-recommends libexpat1 && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y --no-install-recommends libexpat1 && rm -rf /var/lib/apt/lists/*
 ENV PYTHONUNBUFFERED=1
 WORKDIR /app
 COPY backend/requirements-deploy.txt backend/requirements-deploy.txt
