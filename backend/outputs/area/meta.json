@@ -1,0 +1,206 @@
+{
+ "season": "rabi_2021_22",
+ "season_type": "rabi",
+ "classes": [
+  "berseem",
+  "chickpea",
+  "fallow",
+  "garlic",
+  "green_pea",
+  "lentil",
+  "maize",
+  "mustard",
+  "potato",
+  "rice",
+  "sugarcane",
+  "wheat"
+ ],
+ "crop_colors": {
+  "berseem": "#2e8b3d",
+  "chickpea": "#e3b505",
+  "fallow": "#b8a07e",
+  "garlic": "#1f78b4",
+  "green_pea": "#e7298a",
+  "lentil": "#66a61e",
+  "maize": "#d95f02",
+  "mustard": "#7570b3",
+  "potato": "#a6761d",
+  "rice": "#1b9e77",
+  "sugarcane": "#e6ab02",
+  "wheat": "#666666"
+ },
+ "n_periods": 24,
+ "advisory_period": 23,
+ "periods": [
+  {
+   "t": "0",
+   "start": "2021-10-16",
+   "end": "2021-10-23"
+  },
+  {
+   "t": "1",
+   "start": "2021-10-24",
+   "end": "2021-10-31"
+  },
+  {
+   "t": "2",
+   "start": "2021-11-01",
+   "end": "2021-11-08"
+  },
+  {
+   "t": "3",
+   "start": "2021-11-09",
+   "end": "2021-11-16"
+  },
+  {
+   "t": "4",
+   "start": "2021-11-17",
+   "end": "2021-11-24"
+  },
+  {
+   "t": "5",
+   "start": "2021-11-25",
+   "end": "2021-12-02"
+  },
+  {
+   "t": "6",
+   "start": "2021-12-03",
+   "end": "2021-12-10"
+  },
+  {
+   "t": "7",
+   "start": "2021-12-11",
+   "end": "2021-12-18"
+  },
+  {
+   "t": "8",
+   "start": "2021-12-19",
+   "end": "2021-12-26"
+  },
+  {
+   "t": "9",
+   "start": "2021-12-27",
+   "end": "2022-01-03"
+  },
+  {
+   "t": "10",
+   "start": "2022-01-04",
+   "end": "2022-01-11"
+  },
+  {
+   "t": "11",
+   "start": "2022-01-12",
+   "end": "2022-01-19"
+  },
+  {
+   "t": "12",
+   "start": "2022-01-20",
+   "end": "2022-01-27"
+  },
+  {
+   "t": "13",
+   "start": "2022-01-28",
+   "end": "2022-02-04"
+  },
+  {
+   "t": "14",
+   "start": "2022-02-05",
+   "end": "2022-02-12"
+  },
+  {
+   "t": "15",
+   "start": "2022-02-13",
+   "end": "2022-02-20"
+  },
+  {
+   "t": "16",
+   "start": "2022-02-21",
+   "end": "2022-02-28"
+  },
+  {
+   "t": "17",
+   "start": "2022-03-01",
+   "end": "2022-03-08"
+  },
+  {
+   "t": "18",
+   "start": "2022-03-09",
+   "end": "2022-03-16"
+  },
+  {
+   "t": "19",
+   "start": "2022-03-17",
+   "end": "2022-03-24"
+  },
+  {
+   "t": "20",
+   "start": "2022-03-25",
+   "end": "2022-04-01"
+  },
+  {
+   "t": "21",
+   "start": "2022-04-02",
+   "end": "2022-04-09"
+  },
+  {
+   "t": "22",
+   "start": "2022-04-10",
+   "end": "2022-04-17"
+  },
+  {
+   "t": "23",
+   "start": "2022-04-18",
+   "end": "2022-04-25"
+  }
+ ],
+ "mid_doy": [
+  293,
+  301,
+  309,
+  317,
+  325,
+  333,
+  341,
+  349,
+  357,
+  365,
+  8,
+  16,
+  24,
+  32,
+  40,
+  48,
+  56,
+  64,
+  72,
+  80,
+  88,
+  96,
+  104,
+  112
+ ],
+ "shape": [
+  252,
+  281
+ ],
+ "transform": [
+  20.0,
+  0.0,
+  658220.0,
+  0.0,
+  -20.0,
+  2792120.0
+ ],
+ "crs": "PROJCS[\"WGS 84 / UTM zone 43N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32643\"]]",
+ "bounds_latlon": [
+  [
+   25.190940373868056,
+   76.57025338247993
+  ],
+  [
+   25.23703850751612,
+   76.6266378765288
+  ]
+ ],
+ "model": "xgboost"
+}

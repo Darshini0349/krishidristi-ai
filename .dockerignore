@@ -1,0 +1,13 @@
+**/venv
+**/.venv
+**/__pycache__
+**/node_modules
+frontend/dist
+backend/outputs/live_cache
+backend/outputs/*.json
+!backend/outputs/metrics.json
+backend/outputs/krishidrishti.db
+datasets/raw
+deploy/_space
+*.pyc
+.git
